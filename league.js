@@ -20,6 +20,15 @@ const RESULTS = {
   14: [0, 2], // NS Echo 0-2 NS Foxtrot
   15: [2, 0], // NS Chaos 2-0 NS Bravo
   16: [0, 2], // NS Delta 0-2 NS Gamma
+  // Week 3
+  17: [0, 2], // NS Havoc 0-2 ESC
+  18: [2, 0], // Vortex V 2-0 NS Foxtrot
+  19: [2, 0], // The OTC 2-0 NS Bravo
+  20: [0, 2], // NS Echo 0-2 NS Chaos
+  21: [2, 1], // NS Delta 2-1 ESC
+  22: [2, 1], // NS Havoc 2-1 NS Bravo
+  23: [0, 2], // NS Gamma 0-2 NS Foxtrot
+  24: [2, 1], // Vortex V 2-1 NS Chaos
 };
 
 const FIXTURES = [
