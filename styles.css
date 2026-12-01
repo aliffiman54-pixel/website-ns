@@ -179,7 +179,6 @@ tr.cut td { border-bottom: 2px solid var(--gold); }
 .block > h3 { margin-bottom: var(--space-3); }
 .league-hero { display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-5); align-items: center; padding: var(--space-5); background: #000; clip-path: var(--chamfer); margin-bottom: var(--space-6); }
 .league-hero > * { min-width: 0; }
-.anthem-video { display: block; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--gold); }
 .league-intro { font-size: var(--text-l); line-height: 1.35; max-width: 40ch; margin-bottom: var(--space-5); }
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4); }
 .facts dt { font: italic 400 var(--text-xl)/1.1 var(--font-display); color: var(--gold); }
